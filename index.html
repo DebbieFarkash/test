@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>גן החיות שלי</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #a8e6cf, #dcedc1);
+      margin: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #4caf50;
+      color: white;
+      padding: 20px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .animal {
+      background: white;
+      border-radius: 20px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .animal:hover {
+      transform: scale(1.05);
+    }
+    .animal img {
+      width: 100%;
+      border-radius: 15px;
+    }
+    .animal h3 {
+      margin: 10px 0 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>🌿 גן החיות הקסום 🌿</header>
+
+<div class="container">
+  <div class="animal">
+    <img src="https://source.unsplash.com/300x200/?lion" alt="אריה">
+    <h3>🦁 אריה</h3>
+    <p>מלך החיות, חזק ומרשים.</p>
+  </div>
+
+  <div class="animal">
+    <img src="https://source.unsplash.com/300x200/?elephant" alt="פיל">
+    <h3>🐘 פיל</h3>
+    <p>גדול ועדין עם זיכרון מצוין.</p>
+  </div>
+
+  <div class="animal">
+    <img src="https://source.unsplash.com/300x200/?giraffe" alt="ג'ירפה">
+    <h3>🦒 ג'ירפה</h3>
+    <p>החיה עם הצוואר הארוך ביותר.</p>
+  </div>
+
+  <div class="animal">
+    <img src="https://source.unsplash.com/300x200/?zebra" alt="זברה">
+    <h3>🦓 זברה</h3>
+    <p>פסים מיוחדים בשחור-לבן.</p>
+  </div>
+</div>
+
+<footer style="padding:20px; background:#4caf50; color:white;">
+  © גן החיות שלי
+</footer>
+
+</body>
+</html>
